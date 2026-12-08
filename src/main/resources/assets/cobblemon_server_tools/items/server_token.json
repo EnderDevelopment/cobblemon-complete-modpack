@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "cobblemon_server_tools:item/server_token"
+  }
+}

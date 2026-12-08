@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemon_server_tools",
+  "version": "1.0.0",
+  "name": "Cobblemon Server Tools",
+  "description": "Small server-side utilities for a Cobblemon community server.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.cobblemonservertools.CobblemonServerToolsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
